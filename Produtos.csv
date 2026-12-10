@@ -1,8 +1,6 @@
 nome,setor,preco,quantidadePorClique
-Pastel,COMIDA,10.00,1
-Bolo Padroeira,COMIDA,10.00,1
-Agua,BEBIDA,3.50,1
-Cerveja,BEBIDA,6.00,1
-Refrigerante,BEBIDA,6.00,1
---- Obrigado ----- Pela Ajuda --,DIVERSO,00.00,1
-- Agradecemos - -- Pela Ajuda --,DIVERSO,00.00,1
+Pastel,DIVERSO,10.00,1
+Bolo Padroeira,DIVERSO,10.00,1
+Agua,DIVERSO,3.50,1
+Cerveja,DIVERSO,6.00,1
+Refrigerante,DIVERSO,6.00,1
